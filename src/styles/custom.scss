@@ -1,0 +1,15 @@
+// styles/custom.scss
+
+.episode-chip {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  padding: 0.15rem 0.6rem;
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+
+.episode-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
